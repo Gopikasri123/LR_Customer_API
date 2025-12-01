@@ -1,0 +1,14 @@
+[
+    {
+        "actionName": "Customer",
+        "steps": [
+            {
+                "stepId": "STEP1",
+                "stepName": "Url: Customer_API",
+                "infFile": "t2.inf",
+                "time": 1764141019464
+            }
+        ],
+        "transactions": []
+    }
+]
